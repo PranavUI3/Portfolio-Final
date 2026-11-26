@@ -1,10 +1,4 @@
-/**
- * Navigation JavaScript
- * Author: Pranav Sharma
- */
-
 document.addEventListener("DOMContentLoaded", () => {
-  // 1. Automatically highlight active link based on current page URL
   const currentPath = window.location.pathname.split("/").pop() || "index.html";
   const navLinks = document.querySelectorAll(".nav-link");
 
@@ -18,7 +12,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  // 2. Close mobile navbar drawer when a link is clicked
   const navbarCollapse = document.getElementById("navbarNav");
   if (navbarCollapse) {
     navLinks.forEach((link) => {
