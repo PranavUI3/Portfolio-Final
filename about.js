@@ -1,1 +1,1 @@
-alert("Hello About Page")
+// All shared JavaScript is kept in script.js.
